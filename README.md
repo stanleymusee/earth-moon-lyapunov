@@ -2,6 +2,8 @@
 
 If you start a spacecraft near Earth–Moon L1 with the right sideways speed, it can trace a loop and return to the same position **and** velocity. A small change in that starting speed can send it away from the loop. This project finds those starting speeds for eight orbits around L1 and L2 and measures how sensitive each orbit is to small disturbances.
 
+> **Mission design study:** [From Earth–Moon L1 to L2](MISSION_DESIGN.md) builds a transfer with manifold arcs, three burns, 1,000 dispersion runs and a JPL DE441 replay.
+
 ![Eight computed Lyapunov orbits, shown relative to Earth–Moon L1 and L2](results/orbits.svg)
 
 ## What I set out to check

@@ -1,0 +1,33 @@
+{
+  "crossings": [
+    36,
+    36
+  ],
+  "position_matched_seeds": 5,
+  "verified_candidates": 3,
+  "departure_jacobi": 3.1771974550606163,
+  "arrival_jacobi": 3.1710769976688815,
+  "matched_energy_l1_offset_km": 5701.817388712483,
+  "matched_energy_crossings": [
+    36,
+    36
+  ],
+  "matched_energy_best_section_velocity_gap_m_s": 98.34043264232318,
+  "total_delta_v_m_s": 145.51991054409527,
+  "burns_m_s": [
+    0.2796811644657192,
+    145.11734794433661,
+    0.12288143529295015
+  ],
+  "coast_days": 34.772740578509115,
+  "minimum_lunar_altitude_km": 5813.026127915026,
+  "max_position_shooting_error_km": 1.662088351551943e-05,
+  "two_burn_same_time_delta_v_m_s": null,
+  "inertial_circular_replay_miss_km": 0.03184956288132967,
+  "elliptic_e_0_055_replay_miss_km": 98036.22641628822,
+  "dispersion_cases": 1000,
+  "sampled_impact_cases": 42,
+  "median_error_km": 105142.72787224362,
+  "p95_error_km": 1462534.9079100091,
+  "p95_velocity_error_m_s": 2617.5743997918325
+}
